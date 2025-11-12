@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barcelos-bets-1836f.web.app/sitemap.xml

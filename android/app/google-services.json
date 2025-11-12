@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "977228884623",
+    "project_id": "barcelos-bets-1836f",
+    "storage_bucket": "barcelos-bets-1836f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977228884623:android:cc6506fc7a7b307dd0defa",
+        "android_client_info": {
+          "package_name": "com.example.apostaspopular"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCAafk1oOApeqUCQ5Nzw9S0fPL5ptwTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977228884623:android:4a2b391bb0ea32ced0defa",
+        "android_client_info": {
+          "package_name": "pt.masm.barcelosbet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcCAafk1oOApeqUCQ5Nzw9S0fPL5ptwTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

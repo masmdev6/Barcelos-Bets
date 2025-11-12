@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+  <!-- ✅ FORÇAR GOOGLE A ATUALIZAR VERSÃO -->
+  <!-- version-force: 2025-11-07-16h -->
+
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ✅ META DESCRIPTION PARA O GOOGLE -->
+  <meta name="description" content="O Futebol Popular de Barcelos é o mais vibrante e apaixonante do desporto popular. Trazemos essa energia para uma plataforma de apostas 100% fictícia, onde competes, fazes previsões e tentas alcançar o Top 1 do ranking de Barcelos, tudo grátis e sem dinheiro real.">
+
+  <meta name="google-adsense-account" content="ca-pub-6834682978687629">
+
+  <!-- ✅ TÍTULO PRINCIPAL -->
+  <title>Barcelos Bets</title>
+
+  <!-- ✅ FAVICON COM VERSÃO (forçar atualização) -->
+  <link rel="icon" type="image/png" href="favicon.png?v=3">
+  <link rel="apple-touch-icon" type="image/png" href="favicon.png?v=3">
+
+  <!-- ✅ Manifest (PWA) com versão -->
+  <link rel="manifest" href="manifest.json?v=3">
+
+  <!-- ✅ ADSENSE -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6834682978687629" crossorigin="anonymous"></script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background-color: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ✅ Conteúdo invisível, mas lido pelo Google */
+    .hidden-seo-content {
+      position: absolute;
+      left: -9999px;
+      top: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      visibility: hidden;
+    }
+
+    #loading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-size: 16px;
+      color: #bbb;
+    }
+  </style>
+
+  <!-- ✅ Splash screen -->
+  <style id="splash-screen-style">
+    html { height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100%;
+      background-color: #42a5f5;
+      background-size: 100% 100%;
+    }
+    .center {
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  </style>
+
+  <script id="splash-screen-script">
+    function removeSplashFromWeb() {
+      document.getElementById("splash")?.remove();
+      document.getElementById("splash-branding")?.remove();
+      document.body.style.background = "transparent";
+    }
+  </script>
+
+</head>
+
+<body>
+
+<!-- ✅ SEO CONTENT — Google usa isto nas SERPs -->
+<div class="hidden-seo-content">
+  <h1>Barcelos Popular Bets</h1>
+
+  <p>O Futebol Popular de Barcelos é reconhecido como um dos mais intensos e apaixonantes do desporto popular. Inspirados por essa força local, criámos uma plataforma de apostas totalmente fictícia onde qualquer pessoa pode participar e mostrar o seu conhecimento.</p>
+
+  <p>Aqui fazes previsões semanais, acumulas tokens virtuais e competes com outros jogadores pelo prestigiado lugar de Top 1 do ranking das apostas de Barcelos, sempre de forma gratuita, sem dinheiro real e apenas por diversão.</p>
+
+  <p>Se adoras o futebol popular, este é o teu campo de jogo. Junta-te à competição e prova que és o melhor apostador de Barcelos!</p>
+
+  <p>Saiba mais em:</p>
+  <a href="/sobre">Sobre Nós</a> |
+  <a href="/politica">Política de Privacidade</a> |
+  <a href="/termos">Termos de Uso</a> |
+  <a href="/contacto">Contacto</a>
+</div>
+
+<!-- ✅ Loading enquanto Flutter carrega -->
+<div id="loading">A iniciar aplicação...</div>
+
+<!-- ✅ Flutter Web App com versão (forçar Google a ver update) -->
+<script src="flutter_bootstrap.js?v=3" async></script>
+
+<noscript>
+  <div style="text-align:center; margin-top:30px; color:white;">
+    Por favor ativa o JavaScript para usar a aplicação completa.
+  </div>
+</noscript>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "barcelos-bets-1836f"
+  },
+  "targets": {
+    "barcelos-bets-1836f": {
+      "hosting": {
+        "static": [
+          "barcelos-bets-1836f"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
